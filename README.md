@@ -1,4 +1,4 @@
-# governai-meet
+# Governai-meet
 
 AI-assisted automation that converts Teams meeting transcripts into validated,
 governance-checked ticket drafts ready for import into Azure DevOps.
